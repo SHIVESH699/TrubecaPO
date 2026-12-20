@@ -152,8 +152,8 @@ ${item.composition || ''}`;
       const rRate = item.actualRate ?? item.rate;
       const rMrp = item.actualMrp ?? item.mrp;
       const lineAmt = (Number(rQty) || 0) * (Number(rRate) || 0);
-      const batchExp = [item.batchNumber || '-', item.expiryDate ? formatDate(item.expiryDate) : '-'].join('
-');
+      const batchExp = [item.batchNumber || '-', item.expiryDate ? formatDate(item.expiryDate) : '-'].join('\n');
+
       return [
         idx + 1,
         desc,
