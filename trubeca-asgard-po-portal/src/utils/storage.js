@@ -31,15 +31,15 @@ function normalizeState(raw) {
   return {
     pos: Array.isArray(raw.pos) ? raw.pos : sampleCleared ? [] : def.pos,
     suppliers: Array.isArray(raw.suppliers) ? raw.suppliers : sampleCleared ? [] : def.suppliers,
-    medicinesTrubeca:
-        medicinesAsgard:
+        medicinesTrubeca:
+      Array.isArray(raw.medicinesTrubeca) && raw.medicinesTrubeca.length > 0
+        ? raw.medicinesTrubeca
+        : trubecaMedicines,
+    medicinesAsgard:
       Array.isArray(raw.medicinesAsgard) && raw.medicinesAsgard.length > 0
         ? raw.medicinesAsgard
         : asgardMedicines,
 
-        ? raw.medicinesTrubeca
-        : trubecaMedicines,
-    medicinesAsgard: Array.isArray(raw.medicinesAsgard) ? raw.medicinesAsgard : asgardMedicines,
     trash: {
       pos: Array.isArray(raw.trash?.pos) ? raw.trash.pos : [],
       suppliers: Array.isArray(raw.trash?.suppliers) ? raw.trash.suppliers : [],
