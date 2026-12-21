@@ -1,1 +1,1642 @@
-[]
+[
+  {
+    "id": "asgard-1",
+    "name": "AVLIFE-DS",
+    "composition": "Trypsin 96mg + Bromelain 180mg + Rutoside 200mg Tablet (DOUBLE STRENGTH)",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 5900,
+    "price": 550
+  },
+  {
+    "id": "asgard-2",
+    "name": "BETADIF-16",
+    "composition": "Betahistine Hcl 16mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 950,
+    "price": 98
+  },
+  {
+    "id": "asgard-3",
+    "name": "BETADIF-8 *",
+    "composition": "Betahistine Hcl 8mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 430,
+    "price": 58
+  },
+  {
+    "id": "asgard-4",
+    "name": "CEFDIF-100 DT",
+    "composition": "Cefpodoxime 100 mg Dispersible Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1580,
+    "price": 350
+  },
+  {
+    "id": "asgard-5",
+    "name": "CEFDIF-200 DT",
+    "composition": "Cefpodoxime 200 mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2400,
+    "price": 550
+  },
+  {
+    "id": "asgard-6",
+    "name": "CEFDIF-50 DT *",
+    "composition": "Cefpodoxime 50mg Dispersible Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 700,
+    "price": 195
+  },
+  {
+    "id": "asgard-7",
+    "name": "CEFDIF-CV",
+    "composition": "Cefpodoxime 200 mg + Potassium Clavulanate 125 mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*6",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2380,
+    "price": 595
+  },
+  {
+    "id": "asgard-8",
+    "name": "DICLODIF-MR",
+    "composition": "Diclofenac Potassium 50mg + Paracetamol 325mg+Chlorzoxazone 250mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 700,
+    "price": 125
+  },
+  {
+    "id": "asgard-9",
+    "name": "DICLODIF-P",
+    "composition": "Diclofenac Potassium 50mg + Paracetamol 325mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "20*10",
+    "packingStyle": "Blister",
+    "mrp": 390,
+    "price": 130
+  },
+  {
+    "id": "asgard-10",
+    "name": "DICLODIF-S *",
+    "composition": "Diclofenac Potassium 50mg + Serratiopeptidase15mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": null,
+    "price": 98
+  },
+  {
+    "id": "asgard-11",
+    "name": "DICLODIF-SP",
+    "composition": "Diclofenac Potassium 50mg+Paracetamol 325 mg + Serratiopeptidase 10mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 950,
+    "price": 140
+  },
+  {
+    "id": "asgard-12",
+    "name": "DITOCAL-500",
+    "composition": "Calcium Carbonate 500mg + Vitamine D3 250 i.u.Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 750,
+    "price": 74
+  },
+  {
+    "id": "asgard-13",
+    "name": "DITOCAL-CT",
+    "composition": "Calcitriol 0.25mg+Calcium Carbonate 500mg + Zinc Sulphate7.5mg Softgel",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Soft-Gel",
+    "mrp": 1106.25,
+    "price": 125
+  },
+  {
+    "id": "asgard-14",
+    "name": "DITOCAL-Forte",
+    "composition": "Omeg- 3 Fatty Acid (EPA+DHA) + Methylcobalamin +Calcitriol +Calcium\nCarbonate",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Soft-Gel",
+    "mrp": 2400,
+    "price": 450
+  },
+  {
+    "id": "asgard-15",
+    "name": "DITOCAL-K27",
+    "composition": "Calcium Citrate Malate 500mg + Calcitriol 0.25 mcg + Vitamin k2-7 45mcg + Omega 3 Marine Triglycerides Eicosapentaenoic Acid 90mg + Docosahexaenoic Acid 60MG\n + Folic Acid 400 mcg + Boron 1.5mg capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Soft-Gel",
+    "mrp": 2760,
+    "price": 315
+  },
+  {
+    "id": "asgard-16",
+    "name": "DITOCAL-Plus *",
+    "composition": "Calcium Citrate 1000mg + Magnesium 100mg+ Zinc 4mg+ Vitamine D3 200\ni.u.Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 580,
+    "price": 62
+  },
+  {
+    "id": "asgard-17",
+    "name": "DITOCET-5",
+    "composition": "Levocetirizine 5mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 420,
+    "price": 45
+  },
+  {
+    "id": "asgard-18",
+    "name": "DITOCET-A",
+    "composition": "Levocetirizine 5 mg + Ambroxol 60mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 700,
+    "price": 94
+  },
+  {
+    "id": "asgard-19",
+    "name": "DITOCET-M",
+    "composition": "Montelukast Sodium 10mg + Levocetirizine 5mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1300,
+    "price": 158
+  },
+  {
+    "id": "asgard-20",
+    "name": "DITOCET-M-Kid*",
+    "composition": "Montelukast Sodiium 4mg + Levocetirizine HCI2.5 mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 650,
+    "price": 100
+  },
+  {
+    "id": "asgard-21",
+    "name": "DITOCORT-6",
+    "composition": "Deflazacort  6mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1380,
+    "price": 290
+  },
+  {
+    "id": "asgard-22",
+    "name": "DITOFER-XT",
+    "composition": "Ferrous Ascorbate 100mg  + Folic Acid 1.5mg+ Zinc 22.5mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1200,
+    "price": 210
+  },
+  {
+    "id": "asgard-23",
+    "name": "DITOMEF-C *",
+    "composition": "Dicyclomine HCL10mg + Chlordiazepoxide 5mg + Clinidium Br.2.5mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 350,
+    "price": 68
+  },
+  {
+    "id": "asgard-24",
+    "name": "DITOMEF-DM",
+    "composition": "Drotaverine 80mg + Mefenamic Acid 250mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 700,
+    "price": 125
+  },
+  {
+    "id": "asgard-25",
+    "name": "DITORAB-20",
+    "composition": "Rabeprazole  20mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 520,
+    "price": 65
+  },
+  {
+    "id": "asgard-26",
+    "name": "DITORAB-DSR",
+    "composition": "Rabeprazole  20 mg  + Domperidone 30mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 796.88,
+    "price": 110
+  },
+  {
+    "id": "asgard-27",
+    "name": "DITORAB-IT",
+    "composition": "Entric Coated Rabeprazole  20 mg  + Itropride Hydrochloride 150 mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1600,
+    "price": 290
+  },
+  {
+    "id": "asgard-28",
+    "name": "DITORAB-LSR*",
+    "composition": "Rabeprazole  20 mg  + Levosulpiride 75mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1450,
+    "price": 325
+  },
+  {
+    "id": "asgard-29",
+    "name": "ETODIF-P",
+    "composition": "Etoricoxib 60mg + Paracetamol 325mg tablets",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1050,
+    "price": 188
+  },
+  {
+    "id": "asgard-30",
+    "name": "FIXIDIF-100 DT",
+    "composition": "Cefixime 100mg Dispersible Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1100,
+    "price": 250
+  },
+  {
+    "id": "asgard-31",
+    "name": "FIXIDIF-200 LB",
+    "composition": "Cefixime 200mg  Tablet + LACTIC ACID BACILLIUS",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1980,
+    "price": 450
+  },
+  {
+    "id": "asgard-32",
+    "name": "FIXIDIF-50 DT *",
+    "composition": "Cefixime 50mg Dispersible Tablets",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 470,
+    "price": 140
+  },
+  {
+    "id": "asgard-33",
+    "name": "FIXIDIF-CV",
+    "composition": "Cefixime 200mg +Potassium Clavulanate 125mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*6",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1750,
+    "price": 495
+  },
+  {
+    "id": "asgard-34",
+    "name": "FIXIDIF-OL",
+    "composition": "Cefixime 200mg + Ofloxacin 200mg +LACTIC ACID BACILLIUS Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2300,
+    "price": 545
+  },
+  {
+    "id": "asgard-35",
+    "name": "FIXIDIF-OZ *",
+    "composition": "Cefixime 200mg + Ornidazole 500 mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "5*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1680,
+    "price": 495
+  },
+  {
+    "id": "asgard-36",
+    "name": "FLYFLOX-200",
+    "composition": "Ofloxacin 200mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 589.1,
+    "price": 125
+  },
+  {
+    "id": "asgard-37",
+    "name": "FLYFLOX-400 *",
+    "composition": "Ofloxacin 400mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 950,
+    "price": 220
+  },
+  {
+    "id": "asgard-38",
+    "name": "FLYFLOX-OZ",
+    "composition": "Ofloxacin 200mg + Ornidazole 500mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1100,
+    "price": 230
+  },
+  {
+    "id": "asgard-39",
+    "name": "FLUDIF-150",
+    "composition": "Fluconazole 150mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "5*6*1",
+    "packingStyle": "Blister",
+    "mrp": 405,
+    "price": 120
+  },
+  {
+    "id": "asgard-40",
+    "name": "FLUDIF-200",
+    "composition": "Fluconazole 200 mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "20*1",
+    "packingStyle": "Blister",
+    "mrp": 397.82,
+    "price": 90
+  },
+  {
+    "id": "asgard-41",
+    "name": "PREPROSET*",
+    "composition": "Prebiotic + Probiotic + L-Glutathione Capsules",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 850,
+    "price": 195
+  },
+  {
+    "id": "asgard-42",
+    "name": "HEALTHMUST",
+    "composition": "Ginseng 42.5mg + Multivitamins + Multiminerals + Nutrients Softgel",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*3",
+    "packingStyle": "Softgel",
+    "mrp": 980,
+    "price": 139
+  },
+  {
+    "id": "asgard-43",
+    "name": "HEALTHMUST-5G",
+    "composition": "Omega-3 Fatty Acids(EPA+DHA) +Green Tea Extract+Grape Seed\nExtract+Ginkgo Bilob+Ginseng+Vitamins+Minerals+Antioxidant+Trace",
+    "category": "TABLET & CAPSULES",
+    "packSize": "3*10",
+    "packingStyle": "Soft-Gel",
+    "mrp": 522,
+    "price": 96
+  },
+  {
+    "id": "asgard-44",
+    "name": "LEVOTAT-500",
+    "composition": "Levofloxacin 500mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 985,
+    "price": 365
+  },
+  {
+    "id": "asgard-45",
+    "name": "LEVOTAT-250",
+    "composition": "Levofloxacin 250mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 670,
+    "price": 250
+  },
+  {
+    "id": "asgard-46",
+    "name": "LEVOTAT-OZ *",
+    "composition": "Levofloxacin 250 mg + Ornidazole 500 mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 900,
+    "price": 285
+  },
+  {
+    "id": "asgard-47",
+    "name": "LYCODIF",
+    "composition": "Grape Seed Extract 25mg + Lycopene 2mg + Multivitamins + Multiminerals +\nAntioxidants  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Soft-gel",
+    "mrp": 1200,
+    "price": 125
+  },
+  {
+    "id": "asgard-48",
+    "name": "MECODIF-G",
+    "composition": "Mecobalamin 500mcg +  Gabapentin  300mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1546.88,
+    "price": 250
+  },
+  {
+    "id": "asgard-49",
+    "name": "MECODIF-OD",
+    "composition": "Mecobalamin 1500mcg + Alpha Lipoic Acid 100mg + Pyridoxine 3mg + Folic\nAcid",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1680,
+    "price": 315
+  },
+  {
+    "id": "asgard-50",
+    "name": "MECODIF-P",
+    "composition": "Mecobalamin 750mcg +  Pregabalin75mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1450,
+    "price": 315
+  },
+  {
+    "id": "asgard-51",
+    "name": "MECODIF-NT",
+    "composition": "Pregabalin 75mg +mecobalamin 1500mcg+ Nortriptyline hydrochloride 10 mg\nTablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2000,
+    "price": 350
+  },
+  {
+    "id": "asgard-52",
+    "name": "MOXIDIF-375 *",
+    "composition": "Amoxycillin250mg + Potassium Clavulanate 125mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/alu",
+    "mrp": 1250,
+    "price": 575
+  },
+  {
+    "id": "asgard-53",
+    "name": "MOXIDIF-LB-625",
+    "composition": "Amoxycillin 500mg  + Potassium Clavulanate 125mg +Lactic acid bacillus tab",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2600,
+    "price": 750
+  },
+  {
+    "id": "asgard-54",
+    "name": "NAZODIF PLUS",
+    "composition": "Paracetamol 500 mg + Phenylephrine Hydrochloride 5mg + Chlorpheniramine maleate 2mg + Caffeine 16mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "blister",
+    "mrp": 80,
+    "price": 90
+  },
+  {
+    "id": "asgard-55",
+    "name": "NAZODIF",
+    "composition": "Paracetamol 325 mg + Phenylephrine Hydrochloride 5mg + Diphenhydramine\nhydrochloride 25mg + Caffeine anhydrous  16mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 450,
+    "price": 70
+  },
+  {
+    "id": "asgard-56",
+    "name": "NIMNOL-P",
+    "composition": "Nimesulide 100mg + Paracetamol 325mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 609.38,
+    "price": 85
+  },
+  {
+    "id": "asgard-57",
+    "name": "NIMNOL-SP",
+    "composition": "Nimesulide  100mg + Paracetamol 325 mg + Serratiopeptidase 15mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 950,
+    "price": 135
+  },
+  {
+    "id": "asgard-58",
+    "name": "OMNIDIF-20",
+    "composition": "Omeprazole 20mg. Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 306.6,
+    "price": 68
+  },
+  {
+    "id": "asgard-59",
+    "name": "OMIDIF-D",
+    "composition": "Omeprazole 20mg + Domperidone 10mg Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 520,
+    "price": 74
+  },
+  {
+    "id": "asgard-60",
+    "name": "OSTEODIF-CQ",
+    "composition": "Cisuus Quadrangularis cap 500mg",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1960,
+    "price": 290
+  },
+  {
+    "id": "asgard-61",
+    "name": "OSTEODIF-GM*",
+    "composition": "Diacerin 50mg+ Glucosamine750mg+MSM 250mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1380,
+    "price": 330
+  },
+  {
+    "id": "asgard-62",
+    "name": "OSTEODIF-ADVANCE*",
+    "composition": "Tocotrienol, vit. B6, Methylcobalamin,L- methylfolate, & Collagen peptide type-3",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 2690,
+    "price": 580
+  },
+  {
+    "id": "asgard-63",
+    "name": "PANZOMEN-40",
+    "composition": "Pantoprazole 40mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 620,
+    "price": 80
+  },
+  {
+    "id": "asgard-64",
+    "name": "PANZOMEN-D",
+    "composition": "Pantoprazole 40mg  + Domperidone 10mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 780,
+    "price": 94
+  },
+  {
+    "id": "asgard-65",
+    "name": "PANZOMEN-DSR",
+    "composition": "Pantoprazole 40mg  + Domperidone 30mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 950,
+    "price": 138
+  },
+  {
+    "id": "asgard-66",
+    "name": "PROGENOX-200",
+    "composition": "Natural Progestron 200 mg SoftGel Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "SoftGel",
+    "mrp": 2980,
+    "price": 840
+  },
+  {
+    "id": "asgard-67",
+    "name": "SILONAC-MR",
+    "composition": "Aceclofenac 100mg + Paracetamol 325mg +Chlorzoxazone 250mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 850,
+    "price": 125
+  },
+  {
+    "id": "asgard-68",
+    "name": "SILONAC-P",
+    "composition": "Aceclofenac 100mg + Paracetamol 325 mg Tablet (COATED)",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "blister",
+    "mrp": 420,
+    "price": 85
+  },
+  {
+    "id": "asgard-69",
+    "name": "SILONAC-SP",
+    "composition": "Aceclofenac 100mg + Paracetamol 325mg + Serratiopeptidase 15mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1190,
+    "price": 170
+  },
+  {
+    "id": "asgard-70",
+    "name": "SILONAC-T *",
+    "composition": "Thicolchicoside 4 mg + Aceclofenac 100mg  tab",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1500,
+    "price": 460
+  },
+  {
+    "id": "asgard-71",
+    "name": "TRAMODIF-P *",
+    "composition": "Tramadol 50mg  + Paracetamol  325 mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 550,
+    "price": 58
+  },
+  {
+    "id": "asgard-72",
+    "name": "URSONOX-300",
+    "composition": "Ursodeoxycholic acid 300 gm",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*1*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 3500,
+    "price": 1550
+  },
+  {
+    "id": "asgard-73",
+    "name": "VOLRICH",
+    "composition": "Multivitamin +Multimineral +Antioxidant capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 1000,
+    "price": 88
+  },
+  {
+    "id": "asgard-74",
+    "name": "VOMIDIF-MD",
+    "composition": "Ondansetron 4mg Mouth Dissolving Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Alu/Alu",
+    "mrp": 490,
+    "price": 54
+  },
+  {
+    "id": "asgard-75",
+    "name": "WINKFOL-Z *",
+    "composition": "Carbonyl Iron 100mg + Folic Acid 1.5mg + B12  15mcg + Zinc 61.8mg  Capsule",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Blister",
+    "mrp": 640,
+    "price": 78
+  },
+  {
+    "id": "asgard-76",
+    "name": "WORBEND-400*",
+    "composition": "Albendazole 400mg  Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "5*10",
+    "packingStyle": "blister",
+    "mrp": 525,
+    "price": 75
+  },
+  {
+    "id": "asgard-77",
+    "name": "WORBEND-Plus*",
+    "composition": "Albendazole 400mg + Ivermectin 6 mg    Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "1*1*2",
+    "packingStyle": "blister",
+    "mrp": 358,
+    "price": 80
+  },
+  {
+    "id": "asgard-78",
+    "name": "ZITHEM-250 LB",
+    "composition": "Azithromycin 250mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*6",
+    "packingStyle": "Blister",
+    "mrp": 1000,
+    "price": 315
+  },
+  {
+    "id": "asgard-79",
+    "name": "ZITHEM-500 LB",
+    "composition": "Azithromycin 500mg + Lactic Acid Bacillus 60ms Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*5",
+    "packingStyle": "Blister",
+    "mrp": 1600,
+    "price": 500
+  },
+  {
+    "id": "asgard-80",
+    "name": "ZITHEM-500",
+    "composition": "Azithromycin 500mg Tablet",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*5",
+    "packingStyle": "Blister",
+    "mrp": 1195,
+    "price": 440
+  },
+  {
+    "id": "asgard-81",
+    "name": "IMMUCEE",
+    "composition": "Vitamin C , D3 & Zinc Chewable Tablets",
+    "category": "TABLET & CAPSULES",
+    "packSize": "10*10",
+    "packingStyle": "Foil",
+    "mrp": 890,
+    "price": 150
+  },
+  {
+    "id": "asgard-82",
+    "name": "ANTHOLIV",
+    "composition": "Ayurvedic  Liver Formulations  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 135,
+    "price": 19
+  },
+  {
+    "id": "asgard-83",
+    "name": "CEFDIF",
+    "composition": "Cefpodoxime 50mg/5ml   Dry Syrup With Water",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 90,
+    "price": 25
+  },
+  {
+    "id": "asgard-84",
+    "name": "CEFDIF-CV",
+    "composition": "Cefpodoxime 50mg + Potassium Clavulanate31.25mg   Dry Syrup with Water   (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 98,
+    "price": 29
+  },
+  {
+    "id": "asgard-85",
+    "name": "CYPLOL",
+    "composition": "Cyproheptadine2 mg + Trichloline citrate 275mg + Sorbitol   Syrup  (with\nmonocarton) Sugar Free",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200 ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 160,
+    "price": 24
+  },
+  {
+    "id": "asgard-86",
+    "name": "DITOCAL",
+    "composition": "Calcium Carbonate 625 + Magnesium 180mg + Zinc 14mg + Vit. D3 200 IU Syrup",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml.",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 160,
+    "price": 22
+  },
+  {
+    "id": "asgard-87",
+    "name": "DITOCET-M SUS",
+    "composition": "Levocetirizine  Dihydrochloride 2.5mg + Montelukast 4mg Suspension (with\nMonocartoon)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "pet\nbottle",
+    "mrp": 89,
+    "price": 20
+  },
+  {
+    "id": "asgard-88",
+    "name": "DITOFER-XT",
+    "composition": "Ferrous Ascorbate + Folic Acid + Zinc  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 190,
+    "price": 30
+  },
+  {
+    "id": "asgard-89",
+    "name": "DITOMEF-P",
+    "composition": "Mefenamic Acid 50mg + Paracetamol 125mg Sunpensio (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet\nBottle",
+    "mrp": 48,
+    "price": 12
+  },
+  {
+    "id": "asgard-90",
+    "name": "DITOMEF-PDS",
+    "composition": "Mefenamic Acid 100mg + Paracetamol 250mg Sunpension (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 77.33,
+    "price": 17
+  },
+  {
+    "id": "asgard-91",
+    "name": "FIXIDIF",
+    "composition": "Cefixime 50 mg./5 ml Dry  Syrup With Water (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 54.4,
+    "price": 19
+  },
+  {
+    "id": "asgard-92",
+    "name": "FIXIDIF -100 DS",
+    "composition": "Cefixime 100 mg./5 ml Dry  Syrup With Water (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 80.3,
+    "price": 28
+  },
+  {
+    "id": "asgard-93",
+    "name": "FIXIDIF-CV",
+    "composition": "Cefixime 50 mg+ Potassium clavulanate28.5mg  Dry  Syrup with Water (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 95,
+    "price": 23
+  },
+  {
+    "id": "asgard-94",
+    "name": "FLYFLOX",
+    "composition": "",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 47,
+    "price": 12
+  },
+  {
+    "id": "asgard-95",
+    "name": "FLYFLOX-MS",
+    "composition": "Ofloxacin  50 mg + metronidazole 120 mg+  SIMETHICONE 10MG Suspension (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 70.31,
+    "price": 20
+  },
+  {
+    "id": "asgard-96",
+    "name": "HAPPY SHE",
+    "composition": "Ayurvedic Female Uterine Tonic (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 110,
+    "price": 19
+  },
+  {
+    "id": "asgard-97",
+    "name": "HEMDRYL-A",
+    "composition": "Ambroxol 15 mg +Terbutaline sulphate 1.25 mg +Guaiphenesin 50mg+Menthol0.5mg Syrup  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ML",
+    "packingStyle": "Pet bottle",
+    "mrp": 68,
+    "price": 14
+  },
+  {
+    "id": "asgard-98",
+    "name": "HEMDRYL-AT",
+    "composition": "Ambroxol 15mg +Terbutaline 1.25mg+Guaiphenesin50mg+Menthol 1mg Syrup\n(with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet\nBottle",
+    "mrp": 91.88,
+    "price": 18
+  },
+  {
+    "id": "asgard-99",
+    "name": "HEMDRYL-BR",
+    "composition": "Terbutaline sulphate 1.25mg + Bromhexine  Hcl 4mg + Guaiphensin 50mg+Menthol 1.0mg Syrup (with monocaron)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 98,
+    "price": 18
+  },
+  {
+    "id": "asgard-100",
+    "name": "HEMDRYL-D",
+    "composition": "Dextromethorphen HBr.10mg + Phenylepherine 5mg + Chlorpheniremine 2mg Syrup                                  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 98,
+    "price": 18
+  },
+  {
+    "id": "asgard-101",
+    "name": "HEMDRYL-LS",
+    "composition": "Levosalbutamol 1mg+ Ambroxol30mg + Guaiphenesin 50mg Syrup with Water  (with Monocarton )",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60 ML",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 68,
+    "price": 15.5
+  },
+  {
+    "id": "asgard-102",
+    "name": "HEMDRYL-LS",
+    "composition": "Levosalbutamol 1mg+ Ambroxol30mg + Guaiphenesin 50mg Syrup (With\nMonocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 91.88,
+    "price": 18
+  },
+  {
+    "id": "asgard-103",
+    "name": "HEMDRYL-SF",
+    "composition": "Dextromethorphen HBr.10mg + Guaiphensin50mg+ Phenylepherine 5mg + Chlorpheniremine 2mg  Syrup (with monocarton)  Sugar Free",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 98,
+    "price": 18
+  },
+  {
+    "id": "asgard-104",
+    "name": "HEPTADIF *",
+    "composition": "Silymarin 35 mg.L-ornithine L-aspartate 12.5mg.Thiamine HCL 1.5 mg Riboflavine 1.5mg Pyridoxne HCL 1.5mg Niacinamide 20.mg D-Panthenol 5 mg.\nVitamin B12 1",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet bottle",
+    "mrp": null,
+    "price": null
+  },
+  {
+    "id": "asgard-105",
+    "name": "HEPTADIF",
+    "composition": "Silymarin 35 mg.L-ornithine L-aspartate 12.5mg.Thiamine HCL 1.5 mg Riboflavine 1.5mg Pyridoxne HCL 1.5mg Niacinamide 20.mg D-Panthenol 5 mg.\nVitamin B12 1",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 200,
+    "price": 24
+  },
+  {
+    "id": "asgard-106",
+    "name": "LYCODIF*",
+    "composition": "Lycopene + Multivitamins + Multiminerals + Antioxidant   Syrup  (with\nmonocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 80,
+    "price": 14
+  },
+  {
+    "id": "asgard-107",
+    "name": "LYCODIF",
+    "composition": "Lycopene + Multivitamins + Multiminerals + Antioxidant   Syrup  (with\nmonocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 200,
+    "price": 24
+  },
+  {
+    "id": "asgard-108",
+    "name": "LYCODIF-SF",
+    "composition": "Lycopene + Multivitamins + Multiminerals + Antioxidant Sugar Free Syrup  (with\nmonocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 164.62,
+    "price": 26
+  },
+  {
+    "id": "asgard-109",
+    "name": "MOXIDIF-CV",
+    "composition": "Amoxycillin 200mg + Potassium Clavulanate 28.5mg  Dry Syrup  with water (with\nmonocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "30ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 60.3,
+    "price": 25
+  },
+  {
+    "id": "asgard-110",
+    "name": "NAZODIF",
+    "composition": "Paracetamol 125mg +Phenylephrine 5mg,+CPM 1mg. Susp (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 52,
+    "price": 12
+  },
+  {
+    "id": "asgard-111",
+    "name": "NAZODIF DS",
+    "composition": "Paracetamol 250mg +Phenylephrine 5mg,+CPM 1mg. Susp (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet\nBottle",
+    "mrp": 80,
+    "price": 17
+  },
+  {
+    "id": "asgard-112",
+    "name": "SILOMOL",
+    "composition": "Paracetamol 250mg  Suspension  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "60ml",
+    "packingStyle": "Pet\nBottle",
+    "mrp": 45,
+    "price": 13
+  },
+  {
+    "id": "asgard-113",
+    "name": "THEMCID- ELAICHI",
+    "composition": "Megaldrate 400mg + simethicone 20mg  Suspension.\n(Sugar Free, Elaichi Flavour)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "170ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 118,
+    "price": 20
+  },
+  {
+    "id": "asgard-114",
+    "name": "THEMCID- MINT",
+    "composition": "Megaldrate 400mg + simethicone 20mg  Suspension.\n(Sugar Free, Mint Flavour)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "170ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 118,
+    "price": 20
+  },
+  {
+    "id": "asgard-115",
+    "name": "VOLRICH-100",
+    "composition": "Multivitamins + Multiminerals + Antioxidant  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 88,
+    "price": 12
+  },
+  {
+    "id": "asgard-116",
+    "name": "VOLRICH-200",
+    "composition": "Multivitamins + Multiminerals + Antioxidant  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 124.58,
+    "price": 19
+  },
+  {
+    "id": "asgard-117",
+    "name": "VOLRICH-L *",
+    "composition": "B-Complex + L-Lysine + Zinc  Syrup  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet bottle",
+    "mrp": null,
+    "price": null
+  },
+  {
+    "id": "asgard-118",
+    "name": "VOLRICH-L",
+    "composition": "B-Complex + L-Lysine + Zinc  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 160,
+    "price": 19
+  },
+  {
+    "id": "asgard-119",
+    "name": "WHOLEZYME",
+    "composition": "Fungal Diastase + Papain +B Complex  Syrup  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "100ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 90,
+    "price": 12
+  },
+  {
+    "id": "asgard-120",
+    "name": "WHOLEZYME",
+    "composition": "Fungal Diastase + Papain +B Complex  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 180,
+    "price": 19
+  },
+  {
+    "id": "asgard-121",
+    "name": "WHOLEZYME-SF",
+    "composition": "Fungal Diastase + Papain +B Complex  Syrup SUFAR FREE (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 151.27,
+    "price": 22
+  },
+  {
+    "id": "asgard-122",
+    "name": "WINKFOL-FR *",
+    "composition": "Ferric Ammonium citrate 200mg  +B12,7.5mg + Folic Acid0.5mg + Zinc Sulphate 7mg + Pyridoxine 1.5mg +  Sorbitol sol 750mg  Syrup  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "300ml",
+    "packingStyle": "Pet bottle",
+    "mrp": 145,
+    "price": 24
+  },
+  {
+    "id": "asgard-123",
+    "name": "winkfol-z*",
+    "composition": "Carbonyl Iron + Zinc Sulphate + Vit.B12 + Folic Acid  Syrup (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "200ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 98,
+    "price": 19
+  },
+  {
+    "id": "asgard-124",
+    "name": "WORBEND *",
+    "composition": "Albendazole 400mg   Suspension  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "10ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": 15.54,
+    "price": 5.5
+  },
+  {
+    "id": "asgard-125",
+    "name": "WORBEND-Plus*",
+    "composition": "Albendazole 200mg + Ivermectin 1.5mg   Suspension  (with monocarton)",
+    "category": "SYRUPS & SUSPENSIONS",
+    "packSize": "10ml",
+    "packingStyle": "Pet\nbottle",
+    "mrp": null,
+    "price": null
+  },
+  {
+    "id": "asgard-126",
+    "name": "VOLRICH-30ml",
+    "composition": "Multivitamin + Multimineral + Antioxidant Drops  (with  monocarton)",
+    "category": "PEDIATRIC DROPS",
+    "packSize": "30ml",
+    "packingStyle": "Drops",
+    "mrp": 46,
+    "price": 10
+  },
+  {
+    "id": "asgard-127",
+    "name": "VOMIDIF-30ml",
+    "composition": "Ondensetron 2mg (with  monocarton)",
+    "category": "PEDIATRIC DROPS",
+    "packSize": "30ml",
+    "packingStyle": "Drops",
+    "mrp": 40.62,
+    "price": 11
+  },
+  {
+    "id": "asgard-128",
+    "name": "WHOLEZYME-\n30ml",
+    "composition": "Fungal Diastase + Papain+B Complex  Drops (with  monocarton)",
+    "category": "PEDIATRIC DROPS",
+    "packSize": "30ml",
+    "packingStyle": "Drops",
+    "mrp": 55,
+    "price": 10
+  },
+  {
+    "id": "asgard-129",
+    "name": "DITOCAL D3",
+    "composition": "Vitamin D3 (Cholecalciferol ) Oral Solution",
+    "category": "PEDIATRIC DROPS",
+    "packSize": "30ml",
+    "packingStyle": "Drops",
+    "mrp": 70,
+    "price": 18
+  },
+  {
+    "id": "asgard-130",
+    "name": "ALBEDIF *",
+    "composition": "Alfabeta Arteether  Injection",
+    "category": "INJECTIONS",
+    "packSize": "3*2ml",
+    "packingStyle": "Amp",
+    "mrp": 100,
+    "price": 14.5
+  },
+  {
+    "id": "asgard-131",
+    "name": "DECADIF-25*",
+    "composition": "Nandrolone  Decanoate 25mg  Injection              (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Dispo",
+    "mrp": 92,
+    "price": 14
+  },
+  {
+    "id": "asgard-132",
+    "name": "DECADIF-50",
+    "composition": "Nandrolone  Decanoate 50mg  Injection              (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Dispo",
+    "mrp": 178,
+    "price": 18
+  },
+  {
+    "id": "asgard-133",
+    "name": "DICLODIF-1ml",
+    "composition": "Diclofenac  Sodium 75mg  Injection                       (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Amp",
+    "mrp": 34,
+    "price": 4
+  },
+  {
+    "id": "asgard-134",
+    "name": "DITORAB-IV *",
+    "composition": "Rabeprazole 20 mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 88,
+    "price": 19
+  },
+  {
+    "id": "asgard-135",
+    "name": "HEPTADIF-IV*",
+    "composition": "L-Ornithine  L-Asparatete  5gm  Infusion",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Amp",
+    "mrp": 290,
+    "price": 47
+  },
+  {
+    "id": "asgard-136",
+    "name": "MECODIF",
+    "composition": "Mecobalamin 1500mcg  Injection                          (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "5*2ml",
+    "packingStyle": "Amp",
+    "mrp": 48,
+    "price": 6.5
+  },
+  {
+    "id": "asgard-137",
+    "name": "MECODIF-Plus",
+    "composition": "Mecobalamin 1000mcg+ Nicotinamide100mg+Pyridoxine100mg+D-Panthenol\n50mg   Injection                                                             (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Dispo",
+    "mrp": 88,
+    "price": 13
+  },
+  {
+    "id": "asgard-138",
+    "name": "MOXIDIF-1.2 *",
+    "composition": "Amoxycillin1gm + Potassium clavulanate 200mg   Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 119,
+    "price": 42
+  },
+  {
+    "id": "asgard-139",
+    "name": "PANZOMEN-IV",
+    "composition": "Pantoprazole 40mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 45.2,
+    "price": 14
+  },
+  {
+    "id": "asgard-140",
+    "name": "PIPDIF-4.5 *",
+    "composition": "Piperacillin 4mg +Tazobactum 500mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 427,
+    "price": 125
+  },
+  {
+    "id": "asgard-141",
+    "name": "SILOCEF-S 1000*",
+    "composition": "Cefoperazone 500mg + Sulbactum 500 mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 199,
+    "price": 24
+  },
+  {
+    "id": "asgard-142",
+    "name": "SILOCEF-S 1500*",
+    "composition": "Cefoperazone 1000mg + Sulbactum 500 mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": null,
+    "price": null
+  },
+  {
+    "id": "asgard-143",
+    "name": "THEMCEF-1000",
+    "composition": "Ceftriaxone 1000mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 69.8,
+    "price": 19
+  },
+  {
+    "id": "asgard-144",
+    "name": "THEMCEF-250",
+    "composition": "Ceftriaxone 250mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 25.9,
+    "price": 11
+  },
+  {
+    "id": "asgard-145",
+    "name": "THEMCEF-500",
+    "composition": "Ceftriaxone 500mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 56,
+    "price": 14
+  },
+  {
+    "id": "asgard-146",
+    "name": "THEMCEF-S-1.5",
+    "composition": "Ceftriaxone 1gm + Sulbactum 500mg  Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 154.69,
+    "price": 26
+  },
+  {
+    "id": "asgard-147",
+    "name": "THEMCEF-S-375",
+    "composition": "Ceftriaxone 250mg + Sulbactum 125mg   Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 49.5,
+    "price": 14
+  },
+  {
+    "id": "asgard-148",
+    "name": "THEMCEF-S-750*",
+    "composition": "Ceftriaxone 500mg + Sulbactum 250 mg   Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 85,
+    "price": 19
+  },
+  {
+    "id": "asgard-149",
+    "name": "THEMCEF-T-\n1.125 *",
+    "composition": "Ceftriaxone 1gm + Tazobactum 125mg Injection",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 118.1,
+    "price": 39
+  },
+  {
+    "id": "asgard-150",
+    "name": "TRAMODIF  *",
+    "composition": "Tramadol 100mg  Injection                                       (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "5*2ml",
+    "packingStyle": "Amp",
+    "mrp": 26.4,
+    "price": 4.5
+  },
+  {
+    "id": "asgard-151",
+    "name": "VOMIDIF",
+    "composition": "Ondansetron 4mg  Injection                                      (Blister Packing)",
+    "category": "INJECTIONS",
+    "packSize": "5*2ml",
+    "packingStyle": "Amp",
+    "mrp": 12,
+    "price": 4
+  },
+  {
+    "id": "asgard-152",
+    "name": "WORCIN-500",
+    "composition": "Amikacin 500mg  Injection  (with Monocartoon)",
+    "category": "INJECTIONS",
+    "packSize": "Single",
+    "packingStyle": "Vial",
+    "mrp": 90,
+    "price": 19
+  },
+  {
+    "id": "asgard-153",
+    "name": "DICLODIF-Gel",
+    "composition": "Diclofenac,+Methyl Salicylate + Linseed oil + Menthol Gel",
+    "category": "OINTMENTS & GELS",
+    "packSize": "30gm",
+    "packingStyle": "Lemi",
+    "mrp": 68,
+    "price": 14
+  },
+  {
+    "id": "asgard-154",
+    "name": "DENTOR -GEL",
+    "composition": "Potassium Nitrate 5%ww, Sodium monofluorophosphate 0.7% ww toothpaste",
+    "category": "OINTMENTS & GELS",
+    "packSize": "50 gm",
+    "packingStyle": "Lemi",
+    "mrp": 88,
+    "price": 24
+  },
+  {
+    "id": "asgard-155",
+    "name": "KT -LIFE PLUS",
+    "composition": "Clobetasol Propionate 0.05%, Neomycin Sulphate 0.1%, Tolnaftate 1%, Ketoconazole 2%, Lodochlorhydroxyquinoline 1%ww, non creamy base",
+    "category": "OINTMENTS & GELS",
+    "packSize": "15 gm",
+    "packingStyle": "Lemi",
+    "mrp": 95,
+    "price": 18
+  },
+  {
+    "id": "asgard-156",
+    "name": "WINDERM-PLUS",
+    "composition": "Ofloxacin 0.75% w/w+ Ornidazole 2.0% w/w+ Itraconazole 1.0%w/w\n+Clobetasol",
+    "category": "OINTMENTS & GELS",
+    "packSize": "15 gm",
+    "packingStyle": "Lemi",
+    "mrp": 95,
+    "price": 17
+  },
+  {
+    "id": "asgard-157",
+    "name": "DITOCAL-D3",
+    "composition": "Cholecalciferol (Vitamin D3) 60000 IU Sachet",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "20*1",
+    "packingStyle": "Sachet",
+    "mrp": 560,
+    "price": 80
+  },
+  {
+    "id": "asgard-158",
+    "name": "BONERUB",
+    "composition": "Protein Powder (Vanilla Flavour)",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "200gm",
+    "packingStyle": "TinPack",
+    "mrp": null,
+    "price": null
+  },
+  {
+    "id": "asgard-159",
+    "name": "PREPROSET-\n1gm*",
+    "composition": "Protein Powder With DHA (Chocolate Flavour)",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "200gm",
+    "packingStyle": "Plastic Pack",
+    "mrp": 350,
+    "price": 40
+  },
+  {
+    "id": "asgard-160",
+    "name": "DENTOR TOOTHPASTE",
+    "composition": "Instant Energy Drink - Enriched with Vitamin C & Zinc (Orange Flavour)",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "105gm",
+    "packingStyle": "Per Pack",
+    "mrp": 60,
+    "price": 16
+  },
+  {
+    "id": "asgard-161",
+    "name": "GETUPGO",
+    "composition": "Cholecalciferol 60,000 iu Sachets",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "20*1",
+    "packingStyle": "Sachets",
+    "mrp": 760,
+    "price": 88
+  },
+  {
+    "id": "asgard-162",
+    "name": "HEALTHMUST",
+    "composition": "Pain  Relif  Ayurvedic  oil",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "50ml",
+    "packingStyle": "Single",
+    "mrp": 145,
+    "price": 29
+  },
+  {
+    "id": "asgard-163",
+    "name": "HEALTHMUST-\nDHA",
+    "composition": "Prebiotic & Probiotic Sachets",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "20*1g\nm",
+    "packingStyle": "1gm",
+    "mrp": 280,
+    "price": 58
+  },
+  {
+    "id": "asgard-164",
+    "name": "KT- LIFE SOAP",
+    "composition": "Ketoconazol 2.0%w/w",
+    "category": "PROTEIN & NUTRACEUTICALS",
+    "packSize": "75 gm",
+    "packingStyle": "Single",
+    "mrp": 145,
+    "price": 30
+  }
+]
