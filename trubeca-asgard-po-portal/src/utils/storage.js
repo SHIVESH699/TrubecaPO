@@ -32,7 +32,11 @@ function normalizeState(raw) {
     pos: Array.isArray(raw.pos) ? raw.pos : sampleCleared ? [] : def.pos,
     suppliers: Array.isArray(raw.suppliers) ? raw.suppliers : sampleCleared ? [] : def.suppliers,
     medicinesTrubeca:
-      Array.isArray(raw.medicinesTrubeca) && raw.medicinesTrubeca.length > 0
+        medicinesAsgard:
+      Array.isArray(raw.medicinesAsgard) && raw.medicinesAsgard.length > 0
+        ? raw.medicinesAsgard
+        : asgardMedicines,
+
         ? raw.medicinesTrubeca
         : trubecaMedicines,
     medicinesAsgard: Array.isArray(raw.medicinesAsgard) ? raw.medicinesAsgard : asgardMedicines,
